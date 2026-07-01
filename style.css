@@ -1,0 +1,145 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #ffeb;
+    color: #333;
+}
+
+
+nav ul{
+    display: flex;
+    justify-content: flex-end;
+    flex-direction: row;
+    gap: 2rem;
+    color: #fff;
+    font-size: 1.2rem;
+
+    margin: 30px 30px 30px 30px;
+    font-size: 2rem;
+    
+}
+
+.geschichte{
+
+    
+    text-align: center;
+    font-size: 2rem;
+    line-height: 1.6;
+    background-color: aquamarine;
+    margin: 30px auto;
+    padding: 20px 20px;
+    max-width:  1200px; 
+}
+
+
+.titel {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    font-weight: bold;
+    font-family: Georgia, serif;
+    color: #30448c;
+    background-color: #0db73266;
+}
+
+
+
+.box {
+
+    display: flex;
+
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 2rem;
+
+  height: 550px;
+
+  
+  color: white;
+  
+
+}
+
+.box section{
+
+    width: 30%;
+
+    
+    padding: 20px;
+    
+    background: black;
+    border: 2px solid #308c61;
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+    justify-content: center;
+    
+
+}
+
+
+.pasta{
+
+    width: 70%;
+    height: 300px;
+    
+    margin: 0 auto 30px auto;
+    
+    object-fit: cover;
+    
+}
+
+
+
+
+
+
+
+
+
+footer{
+    color: #30448c;
+    display: flex;
+    flex-direction: column;
+    
+    
+    font-size: 1,6rem;
+    text-align: center;
+    margin: 30px;
+}
+
+
+
+@media (max-width: 768px){
+
+
+    .box{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .box section{
+    
+        max-width: 100%;
+    }
+
+
+    .pasta{
+
+    width: 90%;
+    height: 220px;
+}
+
+}
